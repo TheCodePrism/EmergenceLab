@@ -1,0 +1,1 @@
+{"params": {"Separation": 3.5514018691588785, "Alignment": 1.0, "Cohesion": 1.0, "Perception Radius": 50.0, "Predator Avoidance": 2.8271028037383177, "Max Speed": 9.411214953271028, "Max Force": 0.5, "Motion Blur": 0.2}, "obstacles": [], "sim_name": "Boids Flocking"}

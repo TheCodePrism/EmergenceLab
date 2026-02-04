@@ -1,0 +1,91 @@
+{
+    "panel": {
+        "colours": {
+            "dark_bg": "#0a1118ee",
+            "normal_border": "#00d4ff66",
+            "active_border": "#00ffcc"
+        },
+        "misc": {
+            "border_width": "1",
+            "shadow_width": "0",
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "4"
+        }
+    },
+    "button": {
+        "colours": {
+            "normal_bg": "#15202bbb",
+            "hovered_bg": "#1e2e3dbb",
+            "active_bg": "#00d4ff33",
+            "normal_text": "#00d4ff",
+            "hovered_text": "#ffffff",
+            "active_text": "#00ffcc",
+            "normal_border": "#00d4ff33",
+            "hovered_border": "#00d4ffaa",
+            "active_border": "#00ffcc"
+        },
+        "misc": {
+            "border_width": "1",
+            "shape": "rounded_rectangle",
+            "shape_corner_radius": "2"
+        }
+    },
+    "#tab_btn": {
+        "colours": {
+            "normal_bg": "#0a111800",
+            "normal_text": "#556677",
+            "normal_border": "#15202b00",
+            "hovered_bg": "#15202b55"
+        }
+    },
+    "#tab_btn_active": {
+        "colours": {
+            "normal_bg": "#00d4ff11",
+            "normal_text": "#00d4ff",
+            "normal_border": "#00d4ff",
+            "hovered_bg": "#00d4ff22"
+        }
+    },
+    "#section_header": {
+        "colours": {
+            "normal_text": "#00f0ff",
+            "dark_bg": "#00000000"
+        },
+        "misc": {
+            "text_horiz_alignment": "left",
+            "text_vert_alignment": "center"
+        }
+    },
+    "horizontal_slider": {
+        "colours": {
+            "normal_bg": "#0a1118cc",
+            "normal_border": "#00d4ff22",
+            "sliding_button_normal_bg": "#00d4ff",
+            "sliding_button_hovered_bg": "#00ffcc"
+        },
+        "misc": {
+            "border_width": "1",
+            "shadow_width": "0"
+        }
+    },
+    "drop_down_menu": {
+        "colours": {
+            "normal_bg": "#15202bbb",
+            "normal_text": "#00d4ff",
+            "hovered_bg": "#1e2e3dbb",
+            "selected_bg": "#00d4ff22",
+            "normal_border": "#00d4ff33"
+        }
+    },
+    "text_box": {
+        "colours": {
+            "normal_bg": "#050a0fbb",
+            "normal_text": "#8899aa",
+            "normal_border": "#00d4ff22"
+        },
+        "misc": {
+            "border_width": "1",
+            "shape_corner_radius": "4"
+        }
+    }
+}
