@@ -2,17 +2,25 @@
 __pycache__/
 *.py[cod]
 *$py.class
-venc/
+
+# Environments
+env/
+venv/
+.venv/
 myenv/
 .env
-
-# Pygame/GUI
-pygame_gui_theme.json
 
 # IDEs
 .vscode/
 .idea/
+*.swp
+*.swo
 
 # OS
 .DS_Store
 Thumbs.db
+
+# Project Specific
+# (theme.json is allowed as it is the core theme)
+user_settings.json
+*.log
